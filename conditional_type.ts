@@ -14,3 +14,7 @@ type Richpeoplesvehicle ={
 type checkvehicle<T> = T extends keyof Richpeoplesvehicle ? true : false;
 
 type hasbike = checkvehicle<"ship">;
+
+
+
+type DataType<T> =T extends any[] ? "Large" : "Small";

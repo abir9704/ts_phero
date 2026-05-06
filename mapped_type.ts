@@ -26,6 +26,8 @@ type ProductFlags = {
     [K in keyof Product]: boolean;
 };
 
+
+
 // generic type map diye create kora hocche
 
 type ToBoolean<T> = {
@@ -60,4 +62,5 @@ type Box<T> = {
 
 type StringBox = Box<string>;
 type NumberBox = Box<number>;
+
 
